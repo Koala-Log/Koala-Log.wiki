@@ -14,3 +14,9 @@ This is especially useful for:
 This makes `@AutoLogOutput` a powerful tool for continuously tracking critical data points that may not be actively accessed during execution.
 
 ![image](https://github.com/user-attachments/assets/02f297e7-10f5-4e71-a00d-e013b2aff4b1)
+
+
+---
+
+🛠️ **Coming Soon:**  
+Support for **automatically logging `double[]` arrays as `Pose2d` values**, enabling native visualization of array-based position data.
