@@ -2,6 +2,7 @@
 
 A powerful and easy-to‑use annotation-based logging tool for FTC, producing `.wpilog` files fully compatible with AdvantageScope.
 
+join the discord https://discord.gg/XunReBq5
 ### 🚀 What You Can Do
 
 - **Automatically log telemetry** using `@AutoLog` annotations — no manual data handling needed  
@@ -45,7 +46,7 @@ All with minimal boilerplate, and full compatibility with AdvantageScope and FTC
 - **Try it out:** add Koala‑Log to your project and experiment  
 - **Give feedback:** report bugs, feature requests, or usability notes  
 - **Join the effort:** contributions are more than welcome!
-
+- join the discord https://discord.gg/XunReBq5
 ---
 
 Thanks for checking out Koala‑Log — your input helps power a better FTC experience!
